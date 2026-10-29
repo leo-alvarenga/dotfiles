@@ -40,6 +40,7 @@
     # AI tools
     rtk
     ollama
+    agent-browser
     pi-coding-agent
   ];
 }
