@@ -5,9 +5,6 @@
   home.homeDirectory = "/home/lasilva";
   targets.genericLinux.enable = true;
 
-  # GNOME on Ubuntu never gets ~/.nix-profile/share in XDG_DATA_DIRS (60-flatpak clobbers it),
-  # so link nix .desktop files and icons into ~/.local/share.
-  # ponytail: only touches symlinks into /nix/store; refreshed on each switch.
   home.activation.linkDesktopFiles = lib.hm.dag.entryAfter [ "linkGeneration" ] ''
     dst="$HOME/.local/share/applications"
     mkdir -p "$dst"
