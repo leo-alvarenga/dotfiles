@@ -42,5 +42,8 @@
     ollama
     agent-browser
     pi-coding-agent
+
+    # 3rd party tools
+    gh
   ];
 }
